@@ -15,7 +15,7 @@
     - name: {{sub}}
       fetcher:
         class: FileFetcher
-        url: 'https://gitlab.com/vylen/ports/{{sub}}/-/raw/main/packages.json'
+        url: 'https://codeberg.org/vylen/{{sub}}/raw/branch/main/packages.json'
       parser:
         class: VylenPackagesJsonParser
       subrepo: {{sub}}
